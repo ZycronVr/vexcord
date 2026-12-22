@@ -7,6 +7,9 @@ Extras for the Discord app on Windows:
 - Animated colors on your own messages (only you see them)
 - Your Nitro name design always plays
 - Multisend: one message to several friends
+- Read All: one button marks everything as read
+
+Each one is a plugin you can turn on or off in **Settings > Vexcord Settings > Plugins**.
 
 ## Install
 
